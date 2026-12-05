@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" width="260" height="56" role="img" aria-label="Hernandez Consultancy Logo">
+  <rect x="2" y="4" width="48" height="48" rx="8" fill="#ECFDF5" stroke="#065F46" stroke-width="2"/>
+  <rect x="14" y="16" width="24" height="24" rx="3" fill="none" stroke="#065F46" stroke-width="2.2"/>
+  <path d="M20 28 H32 M26 22 V34" fill="none" stroke="#065F46" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="62" y="27" font-family="Cambria, Georgia, serif" font-size="15" font-weight="700" fill="#111827">Hernandez Consultancy</text>
+  <text x="62" y="43" font-family="system-ui, sans-serif" font-size="10" letter-spacing="1.1" fill="#065F46">CREATIVE STRATEGY</text>
+</svg>
