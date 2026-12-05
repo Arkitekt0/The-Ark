@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="Arkitekt Creations Logo">
-  <rect x="2" y="4" width="48" height="48" rx="8" fill="#FEF2F2" stroke="#991B1B" stroke-width="2"/>
-  <path d="M16 38 L26 16 L36 38 M20 31 H32" fill="none" stroke="#991B1B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="62" y="27" font-family="Cambria, Georgia, serif" font-size="16" font-weight="700" fill="#111827">Arkitekt Creations</text>
-  <text x="62" y="43" font-family="system-ui, sans-serif" font-size="10" letter-spacing="1.1" fill="#991B1B">DATA JOURNALISM</text>
-</svg>
